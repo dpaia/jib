@@ -7,7 +7,9 @@
   "instance_id": "googlecontainertools__jib-2688",
   "base_commit": "2cf0cca23e2db5334dcf6285b68d7ddc48a8d850",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "jib-maven-plugin:com.google.cloud.tools.jib.maven.MavenProjectPropertiesTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
