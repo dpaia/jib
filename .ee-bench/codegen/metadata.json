@@ -7,7 +7,9 @@
   "instance_id": "googlecontainertools__jib-2536",
   "base_commit": "4fd4650c2a8fcb4b13b60bdd3ff9449235bf02e8",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "jib-core:com.google.cloud.tools.jib.registry.credentials.DockerConfigCredentialRetrieverTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
