@@ -7,7 +7,9 @@
   "instance_id": "googlecontainertools__jib-4035",
   "base_commit": "934814cc5a2f8d22af8644aabe0d2a2e803818cd",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "jib-core:com.google.cloud.tools.jib.registry.RegistryAuthenticatorTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
