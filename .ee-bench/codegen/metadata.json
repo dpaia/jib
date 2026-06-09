@@ -7,7 +7,10 @@
   "instance_id": "googlecontainertools__jib-4144",
   "base_commit": "440bd4897c6c427cc9a491128aa76c72378d605b",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "jib-cli:com.google.cloud.tools.jib.cli.jar.JarFilesTest",
+      "jib-plugins-common:com.google.cloud.tools.jib.plugins.common.PluginConfigurationProcessorTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
