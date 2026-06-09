@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "benchmark_type": "codegen",
+  "language": "java",
+  "build_system": "gradle",
+  "jvm_version": "8",
+  "instance_id": "googlecontainertools__jib-2536",
+  "base_commit": "4fd4650c2a8fcb4b13b60bdd3ff9449235bf02e8",
+  "expected": {
+    "fail_to_pass": [],
+    "pass_to_pass": []
+  },
+  "environment": {
+    "project_root": "/evaluation-project",
+    "is_maven": false
+  }
+}
